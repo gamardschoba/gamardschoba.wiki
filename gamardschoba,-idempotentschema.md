@@ -1,1 +1,1 @@
-temp
+[აბ](https://dev.azure.com/gamardschoba/gamardschoba/_wiki/wikis/gamardschoba.wiki?pagePath=%2Fgamardschoba%2C%20idempotentschema)
