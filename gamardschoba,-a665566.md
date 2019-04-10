@@ -5,3 +5,5 @@
 [აბგდე ombudsmanship-is](https://github.com/ombudsmanship-is/ombudsmanship-is/wiki/gamardschoba,-a665566)
 
 [აბგდე GitLab](https://gitlab.com/gamardschoba/gamardschoba/wikis/gamardschoba,-a665566)
+
+[აბგდე Tri9vikrama](https://github.com/gamardschoba/gamardschoba/wiki/gamardschoba,-Tri9vikrama)
