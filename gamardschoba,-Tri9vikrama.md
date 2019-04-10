@@ -1,1 +1,1 @@
-temp
+[აბგდ a665566](https://github.com/gamardschoba/gamardschoba/wiki/gamardschoba,-a665566)
