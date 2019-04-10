@@ -1,1 +1,1 @@
-temp
+[აბგ idempotentschema](https://github.com/gamardschoba/gamardschoba/wiki/gamardschoba,-idempotentschema)
